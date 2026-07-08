@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elegant-sanjay-e5671e2e64-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: elegant-sanjay-e5671e2e64
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
